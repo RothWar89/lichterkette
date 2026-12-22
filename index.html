@@ -38,7 +38,7 @@ button:disabled{opacity:.7}
 <script>
 (function(){
 var h='';for(var k=0;k<14;k++){var t=.05+.9*k/13;h+='<circle cx="'+(-10+420*t)+'" cy="'+((1-t)*(1-t)*6+2*(1-t)*t*80+t*t*6+7)+'" r="4.5"/>'}document.getElementById('b').innerHTML=h;
-var ITER=1000000,KEY='fuer-dich-pw',data=null;
+var ITER=3000000,KEY='fuer-dich-pw',data=null;
 function load(){return data||(data=fetch('data.bin',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error('load');return r.arrayBuffer()}).catch(function(e){data=null;throw e}))}
 load().catch(function(){});
 var f=document.getElementById('f'),pw=document.getElementById('pw'),go=document.getElementById('go'),err=document.getElementById('err');
